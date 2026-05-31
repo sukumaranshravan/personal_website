@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shravan Sukumaran</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">S.S</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+    <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+    <li><a onclick="showPage('experience')" id="nav-experience">Experience</a></li>
+    <li><a onclick="showPage('projects')" id="nav-projects">Projects</a></li>
+    <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+  </ul>
+  <div class="nav-toggle" id="navToggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══════════════════ HOME ══════════════════ -->
+<section class="page active" id="home">
+  <div class="home-bg"></div>
+  <div class="home-grid-lines"></div>
+  <div class="home-content">
+    <div class="home-eyebrow">Civil Engineer &amp; Developer</div>
+    <h1>Shravan<br><em>Sukumaran</em></h1>
+    <p class="home-sub">Planning engineer with M.Tech in geotechnics, international project experience in Dubai, and a growing skillset in full-stack web development.</p>
+    <div class="home-ctas">
+      <button class="btn-primary" onclick="showPage('experience')">View Experience →</button>
+      <button class="btn-ghost" onclick="showPage('contact')">Get in Touch</button>
+    </div>
+    <div class="home-stats">
+      <div>
+        <div class="stat-num">2+</div>
+        <div class="stat-label">Years in Dubai</div>
+      </div>
+      <div>
+        <div class="stat-num">9.35</div>
+        <div class="stat-label">M.Tech CGPA</div>
+      </div>
+      <div>
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Web Projects</div>
+      </div>
+      <div>
+        <div class="stat-num">2</div>
+        <div class="stat-label">Engineering Degrees</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ ABOUT ══════════════════ -->
+<section class="page" id="about">
+  <div class="page-header">
+    <div class="page-tag">About me</div>
+    <h2 class="page-title">Engineer by training,<br><em>builder by passion</em></h2>
+  </div>
+  <div class="page-body">
+    <div class="about-grid">
+      <div class="about-bio">
+        <p>I'm <strong>Shravan Sukumaran</strong>, a civil engineer from Kannur, Kerala with a master's degree in Soil Mechanics and Foundation Engineering from SVNIT Surat.</p>
+        <p>My career has spanned <strong>project planning in Dubai</strong>, site engineering for soil investigations, and academic lecturing — giving me a broad, grounded perspective on how things are built.</p>
+        <p>In recent years I've channelled that same methodical thinking into <strong>web development</strong>, building full-stack projects in Django, Node.js, and modern frontend stacks. I believe good software and good infrastructure share the same DNA: clear structure, reliable execution, attention to detail.</p>
+        <p>When I'm not working, you'll find me playing chess, reading, or tinkering with a new side project.</p>
+      </div>
+      <div class="about-details">
+        <div class="detail-card">
+          <div class="detail-card-label">Location</div>
+          <div class="detail-card-value">Kannur, Kerala, India</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-label">Email</div>
+          <div class="detail-card-value">shravan.sukumaran@gmail.com</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-label">Phone</div>
+          <div class="detail-card-value">+91 9447 402 755</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-label">Languages</div>
+          <div class="detail-card-value">Malayalam · English · Hindi</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-label">Interests</div>
+          <div class="detail-card-value">Chess · Coding · Reading · Movies</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="section-heading">Skills</h3>
+    <div class="skills-grid">
+      <div>
+        <div class="skill-group-title">Web Development</div>
+        <div class="skill-item">Python / Django <span class="skill-dot"></span></div>
+        <div class="skill-item">PostgreSQL <span class="skill-dot"></span></div>
+        <div class="skill-item">Node.js / Express <span class="skill-dot"></span></div>
+        <div class="skill-item">HTML / CSS / JS <span class="skill-dot"></span></div>
+        <div class="skill-item">Bootstrap / EJS <span class="skill-dot"></span></div>
+      </div>
+      <div>
+        <div class="skill-group-title">Engineering Tools</div>
+        <div class="skill-item">Primavera P6 <span class="skill-dot"></span></div>
+        <div class="skill-item">AutoCAD <span class="skill-dot"></span></div>
+        <div class="skill-item">Plaxis-3D <span class="skill-dot"></span></div>
+        <div class="skill-item">Excel / LibreOffice <span class="skill-dot"></span></div>
+      </div>
+      <div>
+        <div class="skill-group-title">Domain Knowledge</div>
+        <div class="skill-item">Project Planning <span class="skill-dot"></span></div>
+        <div class="skill-item">Soil Investigations <span class="skill-dot"></span></div>
+        <div class="skill-item">Ground Improvement <span class="skill-dot"></span></div>
+        <div class="skill-item">Report Writing <span class="skill-dot"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ EXPERIENCE ══════════════════ -->
+<section class="page" id="experience">
+  <div class="page-header">
+    <div class="page-tag">Career</div>
+    <h2 class="page-title">Experience &<br><em>Education</em></h2>
+  </div>
+  <div class="page-body">
+
+    <h3 class="section-heading">Work History</h3>
+    <div class="exp-timeline" style="padding-left: 2rem;">
+ <div class="exp-item">
+        <div class="exp-period">Dec 2024<br>— Jun 2026</div>
+        <div>
+          <div class="exp-role">Lecturer in Civil Engineering</div>
+          <div class="exp-company">Govt Polytechnic College Naduvil, Kannur <span class="exp-tag">Contract Basis</span></div>
+          <ul class="exp-bullets">
+            <li>Worked as a Lecturer in GPTC-Naduvil in the Civil Engineering Department</li>
+            <li>Subjects: Hydraulics and Irrigation Engineering Theory and Lab, Geotechnical Engineering Theory and Lab, Transportation Engineering Theory and Lab, IT Systems Lab, Engineering Mechancis Lab, etc.</li>
+            <li>Class Tutor</li>
+            <li>Coordination of various activities involving students</li>
+            <li>Preparation of lab requirement and quotations</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-period">May 2016<br>— Jun 2018</div>
+        <div>
+          <div class="exp-role">Planning Engineer</div>
+          <div class="exp-company">Commodore Contracting LLC, Dubai <span class="exp-tag">Full-time</span></div>
+          <ul class="exp-bullets">
+            <li>Worked on the DAMAC Akoya Oxygen Project — a major residential development</li>
+            <li>Data collection, updating and scheduling of project progress using Primavera</li>
+            <li>Preparation of weekly and monthly project progress reports</li>
+            <li>Coordination with Procurement, QA/QC, QS and Site Engineers</li>
+            <li>Collaborative work with Quantity Surveyor on the same project</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-period">Aug 2019<br>— Apr 2020</div>
+        <div>
+          <div class="exp-role">Freelance Planning Assistant</div>
+          <div class="exp-company">Remote <span class="exp-tag">Freelance</span></div>
+          <ul class="exp-bullets">
+            <li>Dashboard creation and preparation of project progress reports</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-period">Aug 2023<br>— Feb 2024</div>
+        <div>
+          <div class="exp-role">Web Development Intern</div>
+          <div class="exp-company">Internship <span class="exp-tag">Internship</span></div>
+          <ul class="exp-bullets">
+            <li>Backend development using Django Framework</li>
+            <li>Frontend implementation with HTML, CSS, JavaScript and Bootstrap</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-period">—</div>
+        <div>
+          <div class="exp-role">Site Engineer</div>
+          <div class="exp-company">Soil Investigations <span class="exp-tag">Contract</span></div>
+          <ul class="exp-bullets">
+            <li>Supervised soil investigations including SPT and DCPT field tests</li>
+            <li>In-situ and lab testing on samples to recommend ground improvement methods</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-period">Sep 2012<br>— Nov 2012</div>
+        <div>
+          <div class="exp-role">Ad-hoc Lecturer</div>
+          <div class="exp-company">Cooperative Institute of Technology, Vadakara <span class="exp-tag">Academic</span></div>
+          <ul class="exp-bullets">
+            <li>Taught civil engineering subjects for 4 months</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <h3 class="section-heading" style="margin-top: 4rem;">Education</h3>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-card-degree">M.Tech</div>
+        <div class="edu-card-title">Soil Mechanics & Foundation Engineering</div>
+        <div class="edu-card-school">SV National Institute of Technology, Surat</div>
+        <div class="edu-card-score">9.35 / 10 CGPA · July 2015</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card-degree">B.Tech</div>
+        <div class="edu-card-title">Civil Engineering</div>
+        <div class="edu-card-school">Government College of Engineering, Kannur</div>
+        <div class="edu-card-score">68% · May 2012</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card-degree">Higher Secondary</div>
+        <div class="edu-card-title">Biology (Science)</div>
+        <div class="edu-card-school">A.K.G. Memorial Govt. H.S.S.</div>
+        <div class="edu-card-score">81% · March 2007</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card-degree">Secondary</div>
+        <div class="edu-card-title">10th Standard</div>
+        <div class="edu-card-school">SN Trust HSS, Kannur</div>
+        <div class="edu-card-score">83% · March 2005</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════ PROJECTS ══════════════════ -->
+<section class="page" id="projects">
+  <div class="page-header">
+    <div class="page-tag">Portfolio</div>
+    <h2 class="page-title">Projects &<br><em>Works</em></h2>
+  </div>
+  <div class="page-body">
+
+    <h3 class="section-heading">Web Development</h3>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-card-icon">📚</div>
+        <div class="project-card-name">Buddy Book</div>
+        <div class="project-card-desc">A social reading app — track books, connect with readers, and share reviews with your network.</div>
+        <div class="project-card-tech">
+          <span class="tech-pill">Django</span>
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">PostgreSQL</span>
+        </div>
+        <a class="project-card-link" href="https://github.com/sukumaranshravan/buddy_book" target="_blank">View on GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-icon">🌤</div>
+        <div class="project-card-name">Weather API</div>
+        <div class="project-card-desc">Real-time weather lookup app consuming a public weather API with a clean interface.</div>
+        <div class="project-card-tech">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">API Integration</span>
+        </div>
+        <a class="project-card-link" href="https://github.com/sukumaranshravan/Weather_API" target="_blank">View on GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-icon">📧</div>
+        <div class="project-card-name">Thundermail</div>
+        <div class="project-card-desc">An email-related project exploring SMTP, inbox management, or mail workflow automation.</div>
+        <div class="project-card-tech">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+        </div>
+        <a class="project-card-link" href="https://github.com/sukumaranshravan/Thundermail" target="_blank">View on GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-icon">📖</div>
+        <div class="project-card-name">Bookstalgia</div>
+        <div class="project-card-desc">A nostalgia-driven book discovery app — find old favourites and discover new ones.</div>
+        <div class="project-card-tech">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">EJS</span>
+          <span class="tech-pill">Express</span>
+        </div>
+        <a class="project-card-link" href="https://github.com/sukumaranshravan/Bookstalgia" target="_blank">View on GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-icon">💱</div>
+        <div class="project-card-name">Exchange Rate API</div>
+        <div class="project-card-desc">A live currency exchange rate tool deployed on Render. Convert between currencies using real-time data.</div>
+        <div class="project-card-tech">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">API</span>
+          <span class="tech-pill">Render</span>
+        </div>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a class="project-card-link" href="https://github.com/sukumaranshravan/ExchangeRate_API" target="_blank">GitHub →</a>
+          <a class="project-card-link" href="https://exchangerate-api.onrender.com/" target="_blank">Live Demo →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="academic-section">
+      <h3 class="section-heading">Academic Projects & Conferences</h3>
+      <div class="academic-card">
+        <div class="academic-card-label">B.Tech Project</div>
+        <div class="academic-card-title">Structural Analysis and Design of a Shopping Mall</div>
+      </div>
+      <div class="academic-card">
+        <div class="academic-card-label">M.Tech Dissertation</div>
+        <div class="academic-card-title">Bearing Capacity Improvement of Black Cotton Soil Using Soil–Lime and Soil–Cement Columns</div>
+      </div>
+      <div class="academic-card">
+        <div class="academic-card-label">Workshop · Feb 2014 · SVNIT Surat</div>
+        <div class="academic-card-title">Finishing School on Ground Improvement Techniques — Applied Mechanics Dept.</div>
+      </div>
+      <div class="academic-card">
+        <div class="academic-card-label">Conference · Mar 2015 · Vadodara</div>
+        <div class="academic-card-title">5th Indian Young Geotechnical Engineers Conference — Indian Geotechnical Society, Baroda Chapter</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════ CONTACT ══════════════════ -->
+<section class="page" id="contact">
+  <div class="page-header">
+    <div class="page-tag">Get in touch</div>
+    <h2 class="page-title">Let's<br><em>Connect</em></h2>
+  </div>
+  <div class="page-body">
+    <div class="contact-grid">
+      <div>
+        <h3 class="contact-info-title">Open to opportunities</h3>
+        <p class="contact-info-text">Whether it's a project planning role, a web development opportunity, or just a conversation — I'd love to hear from you. I'm based in Kannur, Kerala and open to both local and remote work.</p>
+        <div class="contact-items">
+          <div class="contact-row">
+            <div class="contact-icon">✉</div>
+            <div>
+              <div class="contact-row-label">Email</div>
+              <div class="contact-row-value"><a href="mailto:shravan.sukumaran@gmail.com">shravan.sukumaran@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">☎</div>
+            <div>
+              <div class="contact-row-label">Phone</div>
+              <div class="contact-row-value">+91 9447 402 755</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">⌂</div>
+            <div>
+              <div class="contact-row-label">Address</div>
+              <div class="contact-row-value">"Varada", Thazhe Chovva<br>Kannur, Kerala — 670018</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">&lt;/&gt;</div>
+            <div>
+              <div class="contact-row-label">GitHub</div>
+              <div class="contact-row-value"><a href="https://github.com/sukumaranshravan" target="_blank">github.com/sukumaranshravan</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-field">
+          <label class="form-label">Your Name</label>
+          <input class="form-input" type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="username@mail.com" required>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Subject</label>
+          <input class="form-input" type="text" placeholder="What's this about?">
+        </div>
+        <div class="form-field">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Your message here..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message →</button>
+        <div id="form-msg" style="font-size:0.82rem; color: var(--accent2); display:none;">✓ Thanks! Message noted — please reach out directly via email for a prompt reply.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Shravan Sukumaran · Kannur, Kerala · Created by S.S </p>
+</footer>
+
+<script src="./main.js"></script>
+</body>
+</html>
